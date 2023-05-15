@@ -5,6 +5,9 @@ The QC System needs to support a diversity
 
 
 # Report Components
+
+### Metrics, Plots & Images
+
 ### Modules
 
 ### Controlled language tags
