@@ -22,6 +22,28 @@ There are 3 basic types of modules in a report:
 
 ## Module Anatomy
 ### Current QC Status and History
+Current QC Status and qc history are located in the top left portion of a module.
+![image](https://github.com/AllenInstitute/quality_control_ecosystem/assets/37673624/94042948-5a2b-450a-b2fe-32e206543fb3)
+
+There are 4 options for the overall current status:
+* incomplete: for manual modules, this means that manual review has not been submitted yet and that it still needs to be done
+![qc_current_status](https://github.com/AllenInstitute/quality_control_ecosystem/assets/37673624/0de79955-bc10-4834-8cd3-ef32ce74b2f8)
+
+* pass: there aren't any issues with the data
+
+![image](https://github.com/AllenInstitute/quality_control_ecosystem/assets/37673624/021fcf42-1e47-4686-be84-581a338ea2c0)
+![image](https://github.com/AllenInstitute/quality_control_ecosystem/assets/37673624/26f29c0a-6540-4fb8-8502-23c0f33b6a20)
+
+
+* flag: there are issues with the data that require a follow-up action but the data is still a candidate for public release
+![qc_current_status_flag](https://github.com/AllenInstitute/quality_control_ecosystem/assets/37673624/2332f1e1-6c46-44d4-b807-2280602344d5)
+
+* fail: there are severe issues with the data that impact is candidacy for public release
+![image](https://github.com/AllenInstitute/quality_control_ecosystem/assets/37673624/f7ada32c-8859-4ca1-aa2c-7edc56c4bad6)
+
+The current status is dictated by the most severe tag. For example if a module has 3 tags that indicate a flag, and 1 that indicates a fail, the current status will be fail. 
+
+
 
 
 
