@@ -16,9 +16,18 @@ A QC module is a group of metrics & plots that are  unified by concept/purpose 
 (e.g. evaluating animal stress, evaluating fluorescent signal quality). The name of the module should provide information about it's purpose and what is being evaluated. Each module has a clear qc outcome of pass, flag or fail, and follow-up actions are recommended depending upon what types of issues arise.
 
 There are 3 basic types of modules in a report: 
-* **Informational:** these provide information and context but quality control is not applied to these sections
-* **Automated:** modules comprised of numeric metrics to which thresholds are automatically applied
-* **Manual:** usually a mix of numeric metrics and images or plots. Human evaluation is required and controlled language tags are used to capture known issues
+* **Informational:** these provide information and context but quality control is not applied to these sections. 
+These modules have a "-" in the report summary table and have a light gray banner behind the modules themselves
+![informational_module](https://github.com/AllenInstitute/quality_control_ecosystem/assets/37673624/8706e172-c6e1-42be-acb5-69eea20f7fd1)
+
+* **Automated:** modules comprised of numeric metrics to which thresholds are automatically applied on the back end. 
+These modules are marked with "(automated)" in the report summary table and the module banners. Additionally any flags or thresholds that are automatically applied list "MouseSeeks" as the source and then reference the specific automated threshold in the notes section.
+![automated_modules](https://github.com/AllenInstitute/quality_control_ecosystem/assets/37673624/f406bd6a-6fa6-4b54-9ecd-7f10bf215107)
+
+
+* **Manual:** usually a mix of numeric metrics and images or plots. Human evaluation is required and controlled language tags are used to capture known issues. Manual modules will be listed as "incomplete" in the report summary table and module banners until a human and submitted qc. Once QC has been submitted the QC operators name will be recorded along with their evaluation.
+
+![manual_module](https://github.com/AllenInstitute/quality_control_ecosystem/assets/37673624/36dcde9a-b99c-4b5b-a71c-f3f3abd15ae4)
 
 ## Module Anatomy
 ### Current QC Status and History
