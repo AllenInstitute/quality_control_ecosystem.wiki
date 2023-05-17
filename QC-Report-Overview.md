@@ -36,6 +36,7 @@ Current QC Status and qc history are located in the top left portion of a module
 ![qc_status_history](https://github.com/AllenInstitute/quality_control_ecosystem/assets/37673624/3c51386e-d84b-4540-a259-82be2d96b886)
 
 **Current Status**
+
 The current status table shows the overall current status as well as all the individual tags (flags or fails) that are currently active. 
 The overall current status is just dictated by whatever the most severe tag is, and there are 4 options:  
 
@@ -47,6 +48,7 @@ The overall current status is just dictated by whatever the most severe tag is, 
 All currently active tags are listed with their severity in the table below the overall status. This table also lists the 'source' aka who assigned them (the indiviudal qcer or 'mouseseeks' if automated) and then what controlled language tag or automated threshold was identified. 
 
 **QC History**
+
 This table lives just below the current status table and shows a record of all previous qc decisions even though they are no longer active. For example you may see the history of some tag being applied and then later removed by a project lead. Or in another example perhaps a project lead overrides some automated thresholds. 
 
 
