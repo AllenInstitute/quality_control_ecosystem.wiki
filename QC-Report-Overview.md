@@ -33,7 +33,7 @@ These modules are marked with "(automated)" in the report summary table and the 
 ### Current QC Status and History
 
 Current QC Status and qc history are located in the top left portion of a module: 
-![qc_status_history](https://github.com/AllenInstitute/quality_control_ecosystem/assets/37673624/c1809de2-c9c2-4d46-8573-25f9ee276599)
+![qc_status_history](https://github.com/AllenInstitute/quality_control_ecosystem/assets/37673624/3c51386e-d84b-4540-a259-82be2d96b886)
 
 **Current Status**
 The current status table shows the overall current status as well as all the individual tags (flags or fails) that are currently active. 
