@@ -31,29 +31,23 @@ These modules are marked with "(automated)" in the report summary table and the 
 
 ## Module Anatomy
 ### Current QC Status and History
-Current QC Status and qc history are located in the top left portion of a module.
-![image](https://github.com/AllenInstitute/quality_control_ecosystem/assets/37673624/94042948-5a2b-450a-b2fe-32e206543fb3)
 
-There are 4 options for the overall current status:
+Current QC Status and qc history are located in the top left portion of a module: 
+![qc_status_history](https://github.com/AllenInstitute/quality_control_ecosystem/assets/37673624/c1809de2-c9c2-4d46-8573-25f9ee276599)
+
+**Current Status**
+The current status table shows the overall current status as well as all the individual tags (flags or fails) that are currently active. 
+The overall current status is just dictated by whatever the most severe tag is, and there are 4 options:  
+
 * incomplete: for manual modules, this means that manual review has not been submitted yet and that it still needs to be done
-![qc_current_status](https://github.com/AllenInstitute/quality_control_ecosystem/assets/37673624/0de79955-bc10-4834-8cd3-ef32ce74b2f8)
-
 * pass: there aren't any issues with the data
-
-![image](https://github.com/AllenInstitute/quality_control_ecosystem/assets/37673624/021fcf42-1e47-4686-be84-581a338ea2c0)
-![image](https://github.com/AllenInstitute/quality_control_ecosystem/assets/37673624/26f29c0a-6540-4fb8-8502-23c0f33b6a20)
-
-
 * flag: there are issues with the data that require a follow-up action but the data is still a candidate for public release
-![qc_current_status_flag](https://github.com/AllenInstitute/quality_control_ecosystem/assets/37673624/2332f1e1-6c46-44d4-b807-2280602344d5)
-
 * fail: there are severe issues with the data that impact is candidacy for public release
-![image](https://github.com/AllenInstitute/quality_control_ecosystem/assets/37673624/f7ada32c-8859-4ca1-aa2c-7edc56c4bad6)
 
-The current status is dictated by the most severe tag. For example if a module has 3 tags that indicate a flag, and 1 that indicates a fail, the current status will be fail. 
+All currently active tags are listed with their severity in the table below the overall status. This table also lists the 'source' aka who assigned them (the indiviudal qcer or 'mouseseeks' if automated) and then what controlled language tag or automated threshold was identified. 
 
-
-
+**QC History**
+This table lives just below the current status table and shows a record of all previous qc decisions even though they are no longer active. For example you may see the history of some tag being applied and then later removed by a project lead. Or in another example perhaps a project lead overrides some automated thresholds. 
 
 
 
