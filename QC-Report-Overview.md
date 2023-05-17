@@ -26,6 +26,10 @@ These modules are marked with "(automated)" in the report summary table and the 
 
 
 # Module Anatomy
+There are 3 basic components to 
+![ModuleAnatomy](https://github.com/AllenInstitute/quality_control_ecosystem/assets/37673624/d9a34884-5a4e-4f8d-b694-6a1427651c4a)
+
+
 ## Current QC Status and History
 
 Current QC Status and qc history are located in the top left portion of a module: 
