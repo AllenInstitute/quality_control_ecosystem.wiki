@@ -43,12 +43,17 @@ The overall current status is just dictated by whatever the most severe tag is, 
 
 All currently active tags are listed with their severity in the table below the overall status. This table also lists the 'source' aka who assigned them (the indiviudal qcer or 'mouseseeks' if automated) and then what controlled language tag or automated threshold was identified. 
 
-Current Status Table Example: 
+**Current Status Example**
+In the example below you will see that the overall status is Fail. This is an automated section where there was 1 failure tag, 2 flag tags and another tag that had a manual override.
 ![current_status_fail](https://github.com/AllenInstitute/quality_control_ecosystem/assets/37673624/5771bfd5-c15d-47eb-b63a-3659a0fc419c)
+
 
 ### QC History
 
 This table lives just below the current status table and shows a record of all previous qc decisions even though they are no longer active. For example you may see the history of some tag being applied and then later removed by a project lead. Or in another example perhaps a project lead overrides some automated thresholds.
+
+**History Example**
+In this example of qc history you see that the section was previously passed without incident, but if you look at the current status there is an active flag.
 ![image](https://github.com/AllenInstitute/quality_control_ecosystem/assets/37673624/bc662b4e-f4c8-4ef3-b5fb-e5a7896d1c41)
 
 
