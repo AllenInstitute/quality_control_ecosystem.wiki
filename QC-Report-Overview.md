@@ -54,11 +54,11 @@ Current Status Table Example:
 
 This table lives just below the current status table and shows a record of all previous qc decisions even though they are no longer active. For example you may see the history of some tag being applied and then later removed by a project lead. Or in another example perhaps a project lead overrides some automated thresholds. 
 
+### Automated thresholds
 
+### Controlled language tags
 
-## Controlled language tags
-
-## Follow-up actions
+### Follow-up actions
 
 
 
