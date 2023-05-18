@@ -26,9 +26,11 @@ These modules are marked with "(automated)" in the report summary table and the 
 
 
 # Module Anatomy
-There are 3 basic components to 
+There are 3 basic components to all non-informational, qc-able  modules: 
 [[https://github.com/AllenInstitute/quality_control_ecosystem/blob/main/images/wiki/qc_report_overview/ModuleAnatomy.png]]
-
+* **QC Status & History**: shows the current overall qc status of the module (ie what QC decision was made) as well as the history of qc decisions.
+* **Controlled Language Tags**: Tags of known issues that reviewers can apply to a particular module.
+* **Metrics & Plots**: The metrics and plots that are being evaluated either manually or automated.
 
 
 ## Current QC Status and History
