@@ -3,7 +3,11 @@
 In brief, QC reports are comprised of multiple QC modules. A QC module is a group of metrics & plots that are  unified by concept/purpose 
 (e.g. evaluating animal stress, evaluating fluorescent signal quality). The name of the module should provide information about it's purpose and what is being evaluated. Each module has a clear qc outcome of pass, flag or fail, and follow-up actions are recommended depending upon what types of issues arise.
 
-At the top of each report is a Report Summary table which lists all the report's qc modules and their current QC status and provides internal jump links to each of the modules. ![image](https://github.com/AllenInstitute/quality_control_ecosystem/assets/37673624/53226e81-8af0-43ea-adac-521b15f45b1a)
+[[https://github.com/AllenInstitute/quality_control_ecosystem/blob/main/images/wiki/qc_report_overview/Report_overview.png]]
+
+At the top of each report is a Report Summary table which lists all the report's qc modules and their current QC status and provides internal jump links to each of the modules. 
+
+[[https://github.com/AllenInstitute/quality_control_ecosystem/blob/main/images/wiki/qc_report_overview/report_sections.png| width=100]]
 
 More Details information about report components can be found below
 
@@ -27,10 +31,11 @@ These modules are marked with "(automated)" in the report summary table and the 
 
 # Module Anatomy
 There are 3 basic components to all non-informational, qc-able  modules: 
-[[https://github.com/AllenInstitute/quality_control_ecosystem/blob/main/images/wiki/qc_report_overview/ModuleAnatomy.png]]
 * **QC Status & History**: shows the current overall qc status of the module (ie what QC decision was made) as well as the history of qc decisions.
 * **Controlled Language Tags**: Tags of known issues that reviewers can apply to a particular module.
 * **Metrics & Plots**: The metrics and plots that are being evaluated either manually or automated.
+[[https://github.com/AllenInstitute/quality_control_ecosystem/blob/main/images/wiki/qc_report_overview/ModuleAnatomy.png]]
+
 
 
 ## Current QC Status and History
