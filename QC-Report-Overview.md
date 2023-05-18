@@ -35,7 +35,6 @@ There are 3 basic components to all non-informational, qc-able  modules:
 [[https://github.com/AllenInstitute/quality_control_ecosystem/blob/main/images/wiki/qc_report_overview/ModuleAnatomy.png]]
 
 
-
 ## Current QC Status and History
 
 Current QC Status and qc history are located in the top left portion of a module: 
@@ -55,7 +54,7 @@ All currently active tags are listed with their severity in the table below the 
 
 **Current Status Example**
 In the example below you will see that the overall status is Fail. This is an automated section where there was 1 failure tag, 2 flag tags and another tag that had a manual override.
-![current_status_fail](https://github.com/AllenInstitute/quality_control_ecosystem/assets/37673624/5771bfd5-c15d-47eb-b63a-3659a0fc419c)
+[[https://github.com/AllenInstitute/quality_control_ecosystem/blob/main/images/wiki/qc_report_overview/current_status_fail.png]]
 
 
 ### QC History
@@ -64,13 +63,20 @@ This table lives just below the current status table and shows a record of all p
 
 **History Example**
 In this example of qc history you see that the section was previously passed without incident, but if you look at the current status there is an active flag.
-![image](https://github.com/AllenInstitute/quality_control_ecosystem/assets/37673624/bc662b4e-f4c8-4ef3-b5fb-e5a7896d1c41)
+[[https://github.com/AllenInstitute/quality_control_ecosystem/blob/main/images/wiki/qc_report_overview/qc_status_history.png]]
 
 
+## Flag & Failure Tags
+Flags and Failure tags are added to reports in different ways depending upon the module type. 
+
+**Manual modules** utilize "Controlled language tags" which are brief descriptions that capture known issues that a simple metric and threshold do not cover. A more detailed description for the tags can be found by clicking the "information" icon next to the tag.
+
+[[https://github.com/AllenInstitute/quality_control_ecosystem/blob/main/images/wiki/qc_report_overview/Controlled_language_tags_manual.png]]
+
+Operators may select as many controlled language tags as apply to a module.  The severity and follow-up actions of each tag are tracked in a back-end database and appear in the current qc status section and follow-up actions section as soon as qc is submitted for that module.
 
 
-
-
+**Automated modules** automatically apply flag and failure tags based off of metric thresholds that are also tracked in the back-end database
 
 
 
