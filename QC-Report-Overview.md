@@ -12,22 +12,23 @@ More Details information about report components can be found below
 There are 3 basic types of modules in a report: 
 * **Informational:** these provide information and context but quality control is not applied to these sections. 
 These modules have a "-" in the report summary table and have a light gray banner behind the modules themselves
-![informational_module](https://github.com/AllenInstitute/quality_control_ecosystem/assets/37673624/8e3bc166-110e-4986-8aa7-94429447e405| width=400)
+![informational_module](https://github.com/AllenInstitute/quality_control_ecosystem/assets/37673624/8e3bc166-110e-4986-8aa7-94429447e405)
 
 
 * **Automated:** modules comprised of numeric metrics to which thresholds are automatically applied on the back end. 
 These modules are marked with "(automated)" in the report summary table and the module banners. In certain circumstances operators may override automated thresholds. If a manual override of an automated threshold occurs it is tracked.
-![automated_modules](https://github.com/AllenInstitute/quality_control_ecosystem/assets/37673624/c36e3b30-b252-477a-94ae-f4ae8835df08| width=400)
+![automated_modules](https://github.com/AllenInstitute/quality_control_ecosystem/assets/37673624/c36e3b30-b252-477a-94ae-f4ae8835df08)
 
 
 * **Manual:** usually a mix of numeric metrics and images or plots. Manual modules require human evaluation and controlled language tags are used to capture known issues. Manual modules will be listed as "incomplete" in the report summary table and module banners until a human and submitted qc. Once QC has been submitted the QC operators name will be recorded along with their evaluation.
-![manual_module](https://github.com/AllenInstitute/quality_control_ecosystem/assets/37673624/a39329f4-0241-4175-89ad-4966e3fc8312| width=400)
+![manual_module](https://github.com/AllenInstitute/quality_control_ecosystem/assets/37673624/a39329f4-0241-4175-89ad-4966e3fc8312)
 
 
 
 # Module Anatomy
 There are 3 basic components to 
-![ModuleAnatomy](https://github.com/AllenInstitute/quality_control_ecosystem/assets/37673624/d9a34884-5a4e-4f8d-b694-6a1427651c4a)
+[[https://github.com/AllenInstitute/quality_control_ecosystem/blob/main/images/wiki/qc_report_overview/ModuleAnatomy.png]]
+
 
 
 ## Current QC Status and History
