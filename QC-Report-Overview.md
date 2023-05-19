@@ -30,7 +30,7 @@ These modules are marked with "(automated)" in the report summary table and the 
 # Module Anatomy
 There are 3 basic components to all non-informational, qc-able  modules: 
 * **QC Status & History**: shows the current overall qc status of the module (ie what QC decision was made) as well as the history of qc decisions.
-* **Controlled Language Tags**: Tags of known issues that reviewers can apply to a particular module.
+* **Flag & Failure Tags**: Tags of known issues that reviewers can apply to a particular module.
 * **Metrics & Plots**: The metrics and plots that are being evaluated either manually or automated.
 [[https://github.com/AllenInstitute/quality_control_ecosystem/blob/main/images/wiki/qc_report_overview/ModuleAnatomy.png]]
 
@@ -69,14 +69,23 @@ In this example of qc history you see that the section was previously passed wit
 ## Flag & Failure Tags
 Flags and Failure tags are added to reports in different ways depending upon the module type. 
 
-**Manual modules** utilize "Controlled language tags" which are brief descriptions that capture known issues that a simple metric and threshold do not cover. A more detailed description for the tags can be found by clicking the "information" icon next to the tag.
+### Controlled Language Tags
+Manual modules utilize "Controlled language tags" which are brief descriptions that capture known issues that a simple metric and threshold do not cover. A more detailed description for the tags can be found by clicking the "information" icon next to the tag.
 
 [[https://github.com/AllenInstitute/quality_control_ecosystem/blob/main/images/wiki/qc_report_overview/Controlled_language_tags_manual.png]]
 
 Operators may select as many controlled language tags as apply to a module.  The severity and follow-up actions of each tag are tracked in a back-end database and appear in the current qc status section and follow-up actions section as soon as qc is submitted for that module.
 
 
-**Automated modules** automatically apply flag and failure tags based off of metric thresholds that are also tracked in the back-end database
+### Automated Thresholds
+Automated thresholds are used in both manual and automated modules and are applied to numeric metrics. Thresholds for numeric metrics are stored in a back-end database and are automatically applied. The "source" column in the qc status and history tables will show-up as "MouseSeeks" for all automatic thresholds. These metrics that exceed their automatic threshold will turn yellow or red in the metrics table.
+[[https://github.com/AllenInstitute/quality_control_ecosystem/blob/main/images/wiki/qc_report_overview/automated_threshold_fail.png]]
+
+QC-ers can manually override these thresholds when necessary by selecting the pencil button to the right of the metric and providing a reason for the override. The metric will then appear with the manual override status in the current status section. 
+
+[[https://github.com/AllenInstitute/quality_control_ecosystem/blob/main/images/wiki/qc_report_overview/Automatic_threshold_override.png]]
+
+[[https://github.com/AllenInstitute/quality_control_ecosystem/blob/main/images/wiki/qc_report_overview/manual_override_results.png]] 
 
 
 
