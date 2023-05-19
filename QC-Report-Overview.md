@@ -45,10 +45,10 @@ Current QC Status and qc history are located in the top left portion of a module
 The current status table shows the overall current status as well as all the individual tags (flags or fails) that are currently active. 
 The overall current status is just dictated by whatever the most severe tag is, and there are 4 options:  
 
-* incomplete: for manual modules, this means that manual review has not been submitted yet and that it still needs to be done
-* pass: there aren't any issues with the data
-* flag: there are issues with the data that require a follow-up action but the data is still a candidate for public release
-* fail: there are severe issues with the data that impact is candidacy for public release
+* **incomplete**: for manual modules, this means that manual review has not been submitted yet and that it still needs to be done
+* **pass**: there aren't any issues with the data
+* **flag**: there are issues with the data that require a follow-up action but the data is still a candidate for public release
+* **fail**: there are severe issues with the data that impact is candidacy for public release
 
 All currently active tags are listed with their severity in the table below the overall status. This table also lists the 'source' aka who assigned them (the indiviudal qcer or 'mouseseeks' if automated) and then what controlled language tag or automated threshold was identified. 
 
