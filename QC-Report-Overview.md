@@ -54,6 +54,7 @@ All currently active tags are listed with their severity in the table below the 
 
 **Current Status Example**
 In the example below you will see that the overall status is Fail. This is an automated section where there was 1 failure tag, 2 flag tags and another tag that had a manual override.
+
 [[https://github.com/AllenInstitute/quality_control_ecosystem/blob/main/images/wiki/qc_report_overview/current_status_fail.png]]
 
 
