@@ -1,4 +1,4 @@
-# Report Building Overview
+# Report Components Overview
 The QC System needs to support a diversity of projects and report types. To that end we have developed a system of building qc reports that is modular and flexible. Reports are broken down into individual components[(see the Report Overview page for more info)](https://github.com/AllenInstitute/quality_control_ecosystem/wiki/QC-Report-Overview) and each of those components has a collection in the database where with descriptions and other pertinent information.
 
 ## Controlled Language Tags
